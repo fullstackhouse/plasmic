@@ -197,7 +197,7 @@
     "storybook": "^7.5.0",
     "sucrase": "^3.35.0",
     "swc-loader": "^0.2.3",
-    "terser": "^3.17.0",
+    "terser": "^4.8.2",
     "theo": "^8.1.5",
     "ts-loader": "^9.4.2",
     "tsx": "^3.13.0",
